@@ -1,0 +1,11 @@
+smartapi-python
+pyotp
+logzero
+websocket-client
+yfinance
+requests
+pandas
+numpy
+gspread
+google-auth
+beautifulsoup4
